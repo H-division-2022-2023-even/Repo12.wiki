@@ -1,7 +1,7 @@
 # USELESS DEVICES
 A useless machine or useless box is a device which has a function but its direct purpose is deliberately *unknown*. Here is a basic [useless box](https://www.youtube.com/watch?v=7AZvjG5SpYc).Fun Fact! A normal useless box goes for around **3.5k** on [Amazon.](https://www.amazon.in/Calary-Useless-Itself-Machine-Assembled/dp/B077C8VZZS)
 ![Useless box](https://content.instructables.com/FS2/MVJH/HMMFCUIO/FS2MVJHHMMFCUIO.png?auto=webp&frame=1&width=1024&fit=bounds&md=4feb911f70e1def18e6b7c88c25946ef)
-### The following Table lists out the different components of a basic useless box
+## The following Table lists out the different components of a basic useless box
 | Sl No  | Electronic component | Mechanical component | Mechanism / working principle | Links |
 | ------------- | ------------- |------------- | ------------- |------------- |
 | 1  | Arduino Mega | - | Is a low-cost, flexible, and easy-to-use programmable open-source microcontroller board | [Check here](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf)  |
