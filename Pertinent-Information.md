@@ -17,3 +17,5 @@ A useless machine or useless box is a device which has a function but its direct
 |11  |- |Actuating Cross Member 3 Hole |Rotary actuator with hole-in-the-wall for fail safe  |[Check here ](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf) |
 |12 |-  |Switch Hitting Knob |Knobs are mechanical components which allow efficient tightening and loosening of screws. |[Check here ](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf) |
 |13 |-|Servo Arm Short (45mm),Servo Arm,Short Arm |Different mechanical components required to make the arm  |[Check here ](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf) |
+## Images containing design and circuit
+
