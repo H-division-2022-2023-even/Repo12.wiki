@@ -18,4 +18,22 @@ A useless machine or useless box is a device which has a function but its direct
 |12 |-  |Switch Hitting Knob |Knobs are mechanical components which allow efficient tightening and loosening of screws. |[Check here ](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf) |
 |13 |-|Servo Arm Short (45mm),Servo Arm,Short Arm |Different mechanical components required to make the arm  |[Check here ](https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf) |
 ## Images containing design and circuit
+![](https://github.com/H-division-2022-2023-even/Repo12/blob/main/Screenshot%202023-04-19%20005113.png)
+![](https://github.com/H-division-2022-2023-even/Repo12/blob/main/Screenshot%202023-04-19%20005442.png)
+## Solutions available
+Currently there are many commercial useless devices available in the market, you can buy some online on websites like Amazon where you get the most basic useless device with a single switch for about 3.5k INR. Below are some links to useless devices available online.
 
+
+[Do not touch box](https://www.amazon.in/XINHOME-Useless-Machine-Decorative-durable-Surprises/dp/B01HFZAXYK/ref=sr_1_5?keywords=Useless+Box&s=toys&sr=1-5)
+
+[Useless box](https://www.amazon.in/Calary-Useless-Itself-Machine-Assembled/dp/B077C8VZZS/ref=sr_1_4?keywords=Useless+Box&s=toys&sr=1-4)
+
+## Relevant and similar ideas
+* One unique Idea can be to make a useless trash bin which instead of storing trash, litters it.
+* To make it more intense we could add a randomizer where it doesn't let you open the lid of the bin every time, this can be achieved by having a button to open the lid and it is coded such that it opens after *certain* number of attempts.
+
+
+## References:
+* All sorts of information related to a basic useless box is taken from this website. https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf
+* Images are taken from the following website. https://content.instructables.com/pdfs/ESH/TBY9/J282S61H/Useless-Machine-4.pdf
+* Useless box image is taken from the following website. https://content.instructables.com/FS2/MVJH/HMMFCUIO/FS2MVJHHMMFCUIO.png?auto=webp&frame=1&width=1024&fit=bounds&md=4feb911f70e1def18e6b7c88c25946ef
