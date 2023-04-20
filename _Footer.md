@@ -1,4 +1,4 @@
-# USELESS MACHINES
+# USELESS MACHINES 3
 This article is about the device that switches itself off. For the mechanical cranked device, see [do nothing machine](https://en.wikipedia.org/wiki/Do_nothing_machine).
 
  A useless machine or useless box is a device which has a function but its direct purpose is deliberately unknown. The best-known useless machines are those inspired by [Marvin Minsky](https://en.wikipedia.org/wiki/Marvin_Minsky)'s design, in which the device's sole function is to switch itself off by operating its own "off" switch. Such machines were popularised commercially in the 1960s, sold as an amusing engineering [hack](https://en.wikipedia.org/wiki/Hack_(term)), or as a joke.
