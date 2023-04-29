@@ -6,6 +6,8 @@
 |03|Shrusti S|809|740627095|
 |04.|Tejaswini|825|7337819832|
 |05.|Shreelakshmi joshi|836 |9110848402|
+
+# Questions and Answers
  
 |SI NO|Questions|Answers|Objective|Function|Constraint|
 |------|--------|--------|---------|--------|----------|
